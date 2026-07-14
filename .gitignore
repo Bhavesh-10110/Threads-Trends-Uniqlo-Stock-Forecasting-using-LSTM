@@ -1,0 +1,28 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments & virtualenvs
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+.agents/
+.gemini/
+
+# Exclude generated visual plots (to keep git clean)
+outputs/loss_curve.png
+outputs/actual_vs_predicted.png
+outputs/historical_close.png
+outputs/metrics.txt
